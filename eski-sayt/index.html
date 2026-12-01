@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7 Sport Kokand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..800&family=Hanken+Grotesk:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div>
+      <a class="logo" href="#bosh" aria-label="7 Sport Kokand"><img src="./img/logo.png" alt="7 Sport Kokand logotipi" width="92" height="92"></a>
+      <div class="word">7 Sport<small>KOKAND</small></div>
+    </div>
+    <nav aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="#bosh" data-nav="bosh">Bosh sahifa</a></li>
+        <li><a href="#katalog" data-nav="katalog">Katalog</a></li>
+        <li><a href="#dokon" data-nav="dokon">Do'kon</a></li>
+        <li><a href="#boglanish" data-nav="boglanish">Bog'lanish</a></li>
+      </ul>
+    </nav>
+    <div class="quick" id="quick"></div>
+  </aside>
+
+  <div style="min-width:0">
+    <div class="top">
+      <a class="brand" href="#bosh" aria-label="7 Sport Kokand">
+        <span class="logo"><img src="./img/logo.png" alt="" width="40" height="40"></span><b>7 Sport</b>
+      </a>
+      <a class="tg" id="topTg" href="#boglanish" target="_blank" rel="noopener">Telegram</a>
+    </div>
+
+    <main>
+      <section id="bosh">
+        <div class="hero">
+          <div class="mono">Sport kiyim do'koni · Qo'qon</div>
+          <h1>Sport kiyim va poyabzal</h1>
+          <p>Qo'qondagi 7 Sport do'konida mashg'ulot va kundalik kiyim uchun futbolka, kostyum, kurtka, shim, krossovka va aksessuarlar.</p>
+          <div class="btns">
+            <a class="btn solid" href="#katalog">Katalogni ko'rish</a>
+            <a class="btn ghost" href="#boglanish">Bog'lanish</a>
+          </div>
+        </div>
+        <ul class="cats" id="cats"></ul>
+      </section>
+
+      <section id="katalog">
+        <div class="sh">
+          <h2>Katalog</h2>
+          <p>Narx va mavjud o'lchamni Telegram orqali aniqlang.</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Toifa bo'yicha filtr"></div>
+        <div class="grid" id="grid">
+
+      <!-- 1. Core futbolka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi.jpg" alt="Core futbolka" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Core futbolka</h3>
+          <div class="meta">Erkaklar · S–XXL</div>
+          <div class="buy"><span class="price">129 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Core futbolka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 2. Dry-Fit futbolka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi-2.jpg" alt="Dry-Fit futbolka" loading="lazy">
+          <span class="flag">Yangi</span>
+        </div>
+        <div class="info">
+          <h3>Dry-Fit futbolka</h3>
+          <div class="meta">Erkaklar · S–XXL</div>
+          <div class="buy"><span class="price">149 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Dry-Fit futbolka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 3. Oversayz futbolka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-brija.jpg" alt="Oversayz futbolka" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Oversayz futbolka</h3>
+          <div class="meta">Unisex · M–XXL</div>
+          <div class="buy"><span class="price">139 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Oversayz futbolka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 4. Retro futbolka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/nike-brija.jpg" alt="Retro futbolka" loading="lazy">
+          <span class="flag">Hit</span>
+        </div>
+        <div class="info">
+          <h3>Retro futbolka</h3>
+          <div class="meta">Unisex · S–XL</div>
+          <div class="buy"><span class="price">135 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Retro futbolka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 5. Run mayka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-krosovka.jpg" alt="Run mayka" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Run mayka</h3>
+          <div class="meta">Erkaklar · S–XL</div>
+          <div class="buy"><span class="price">99 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Run mayka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 6. Flex top | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Futbolka">
+        <div class="tile">
+          <img class="photo" src="./img/colombia-kurtka.jpg" alt="Flex top" loading="lazy">
+          <span class="flag">Yangi</span>
+        </div>
+        <div class="info">
+          <h3>Flex top</h3>
+          <div class="meta">Ayollar · XS–L</div>
+          <div class="buy"><span class="price">109 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Flex top uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 7. Classic kostyum | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Kostyum">
+        <div class="tile">
+          <img class="photo" src="./img/colombia.jpg" alt="Classic kostyum" loading="lazy">
+          <span class="flag">Hit</span>
+        </div>
+        <div class="info">
+          <h3>Classic kostyum</h3>
+          <div class="meta">Erkaklar · M–XXL</div>
+          <div class="buy"><span class="price">429 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Classic kostyum uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 8. Sprint kostyum | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Kostyum">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi-2.jpg" alt="Sprint kostyum" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Sprint kostyum</h3>
+          <div class="meta">Erkaklar · M–XXL</div>
+          <div class="buy"><span class="price">459 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Sprint kostyum uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 9. Team kostyum | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Kostyum">
+        <div class="tile">
+          <img class="photo" src="./img/colombia-kurtka.jpg" alt="Team kostyum" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Team kostyum</h3>
+          <div class="meta">Unisex · S–XXL</div>
+          <div class="buy"><span class="price">419 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Team kostyum uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 10. Street hudi | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Hudi va kurtka">
+        <div class="tile">
+          <img class="photo" src="./img/colombia.jpg" alt="Street hudi" loading="lazy">
+          <span class="flag">Hit</span>
+        </div>
+        <div class="info">
+          <h3>Street hudi</h3>
+          <div class="meta">Unisex · S–XXL</div>
+          <div class="buy"><span class="price">289 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Street hudi uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 11. Cloud hudi | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Hudi va kurtka">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-brija.jpg" alt="Cloud hudi" loading="lazy">
+          <span class="flag">Yangi</span>
+        </div>
+        <div class="info">
+          <h3>Cloud hudi</h3>
+          <div class="meta">Ayollar · XS–L</div>
+          <div class="buy"><span class="price">299 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Cloud hudi uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 12. Shamolkesar | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Hudi va kurtka">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi.jpg" alt="Shamolkesar" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Shamolkesar</h3>
+          <div class="meta">Erkaklar · M–XXL</div>
+          <div class="buy"><span class="price">349 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Shamolkesar uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 13. Track kurtka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Hudi va kurtka">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi-2.jpg" alt="Track kurtka" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Track kurtka</h3>
+          <div class="meta">Unisex · S–XL</div>
+          <div class="buy"><span class="price">329 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Track kurtka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 14. Daily jogger | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/nike-brija.jpg" alt="Daily jogger" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Daily jogger</h3>
+          <div class="meta">Erkaklar · S–XXL</div>
+          <div class="buy"><span class="price">219 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Daily jogger uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 15. Cargo jogger | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-krosovka.jpg" alt="Cargo jogger" loading="lazy">
+          <span class="flag">Yangi</span>
+        </div>
+        <div class="info">
+          <h3>Cargo jogger</h3>
+          <div class="meta">Erkaklar · M–XXL</div>
+          <div class="buy"><span class="price">239 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Cargo jogger uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 16. Wide keng shim | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/colombia.jpg" alt="Wide keng shim" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Wide keng shim</h3>
+          <div class="meta">Unisex · S–XL</div>
+          <div class="buy"><span class="price">229 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Wide keng shim uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 17. Run shorti | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/nike-brija.jpg" alt="Run shorti" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Run shorti</h3>
+          <div class="meta">Erkaklar · S–XXL</div>
+          <div class="buy"><span class="price">119 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Run shorti uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 18. Basket shorti | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/colombia.jpg" alt="Basket shorti" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Basket shorti</h3>
+          <div class="meta">Erkaklar · M–XXL</div>
+          <div class="buy"><span class="price">129 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Basket shorti uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 19. Active leggins | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/colombia.jpg" alt="Active leggins" loading="lazy">
+          <span class="flag">Hit</span>
+        </div>
+        <div class="info">
+          <h3>Active leggins</h3>
+          <div class="meta">Ayollar · XS–L</div>
+          <div class="buy"><span class="price">159 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Active leggins uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 20. Soft leggins | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Shim">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-brija.jpg" alt="Soft leggins" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Soft leggins</h3>
+          <div class="meta">Ayollar · XS–L</div>
+          <div class="buy"><span class="price">165 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Soft leggins uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 21. Runner krossovka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Poyabzal">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-brija.jpg" alt="Runner krossovka" loading="lazy">
+          <span class="flag">Hit</span>
+        </div>
+        <div class="info">
+          <h3>Runner krossovka</h3>
+          <div class="meta">Unisex · 36–45</div>
+          <div class="buy"><span class="price">489 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Runner krossovka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 22. Street krossovka | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Poyabzal">
+        <div class="tile">
+          <img class="photo" src="./img/adidas-krosovka.jpg" alt="Street krossovka" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Street krossovka</h3>
+          <div class="meta">Erkaklar · 39–45</div>
+          <div class="buy"><span class="price">519 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Street krossovka uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 23. Kepka «7» | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Aksessuar">
+        <div class="tile">
+          <img class="photo" src="./img/nike-brija.jpg" alt="Kepka «7»" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Kepka «7»</h3>
+          <div class="meta">Unisex · Bitta o‘lcham</div>
+          <div class="buy"><span class="price">79 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Kepka «7» uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+      <!-- 24. Gym ryukzak | rasm: src="..." ichiga fayl nomini yozing -->
+      <article class="card" data-cat="Aksessuar">
+        <div class="tile">
+          <img class="photo" src="./img/nike-hudi-2.jpg" alt="Gym ryukzak" loading="lazy">
+        </div>
+        <div class="info">
+          <h3>Gym ryukzak</h3>
+          <div class="meta">Unisex · 25 L</div>
+          <div class="buy"><span class="price">199 000 so‘m</span>
+            <a class="ask" href="#" data-tg target="_blank" rel="noopener" aria-label="Gym ryukzak uchun Telegramda yozish">Buyurtma</a></div>
+        </div>
+      </article>
+        </div>
+        <p class="note">Narxlar so'mda. Rang va o'lcham mavjudligini do'konda yoki Telegramda tekshiring.</p>
+      </section>
+
+      <section id="dokon">
+        <div class="sh">
+          <h2>Do'kon</h2>
+          <p>Qo'qon shahridamiz. Kelib kiyib ko'ring yoki Telegramda yozing.</p>
+        </div>
+        <div class="store">
+          <div class="front"><img class="photo" src="dokon.jpg" data-slug="dokon" data-i="0" alt="7 Sport Kokand do'koni"></div>
+          <div class="about">
+            <p>Yugurish, zal, futbol yoki ko'chada yurish uchun kiyim va poyabzal. Kelib kiyib ko'rasiz, mos o'lchamni joyida tanlaysiz. Kerak bo'lsa, Telegramda rasm va narxni yuboramiz.</p>
+            <dl class="dl">
+              <div><dt class="mono">Manzil</dt><dd id="addr">—</dd></div>
+              <div><dt class="mono">Ish vaqti</dt><dd id="hours">—</dd></div>
+              <div><dt class="mono">O'lchamlar</dt><dd>S–XXL, poyabzal 36–45</dd></div>
+            </dl>
+            <a class="btn solid" id="mapBtn" href="#dokon" target="_blank" rel="noopener">Xaritada ochish <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="boglanish" style="margin-top:clamp(56px,8vw,96px)">
+        <div class="sh">
+          <h2>Bog'lanish</h2>
+          <p>Model, o'lcham va narx haqida yozing yoki qo'ng'iroq qiling.</p>
+        </div>
+        <ul class="lines" id="lines"></ul>
+        <div class="fine mono"><span>© 2026 7 Sport Kokand</span><span>Qo'qon, O'zbekiston</span></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<nav class="tabs" aria-label="Pastki menyu">
+  <a href="#bosh" data-nav="bosh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Bosh</a>
+  <a href="#katalog" data-nav="katalog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Katalog</a>
+  <a href="#dokon" data-nav="dokon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>Do'kon</a>
+  <a href="#boglanish" data-nav="boglanish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 011 1v9a1 1 0 01-1 1h-7l-5 4v-4H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>Aloqa</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>

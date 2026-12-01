@@ -1,142 +1,477 @@
 <!doctype html>
 <html lang="uz">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>7 Sport Kokand</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..800&family=Hanken+Grotesk:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>7 SPORT — Qo‘qondagi sport kiyim va krossovka do‘koni</title>
+  <meta name="description" content="7 SPORT, Qo‘qon: xudi, shim, kurtka va krossovkalar. Kelib kiyib ko‘ring yoki Telegram orqali buyurtma bering.">
+  <meta name="theme-color" content="#0e0e0e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0e0e'/%3E%3Cpath d='M9 8H23V11L15.5 25H11.6L18.9 11.3H9Z' fill='%23f7f7f5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var reduce = false;
+      try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      if (!reduce) d.classList.add('motion');
+      // script.js yuklanmasa, oddiy (gorizontal aylantiriladigan) ko'rinishga qaytamiz
+      window.addEventListener('load', function () {
+        setTimeout(function () { if (!window.__sevenReady) d.classList.remove('motion'); }, 2500);
+      });
+    })();
+  </script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-<div class="shell">
-  <aside class="rail">
-    <div>
-      <a class="logo" href="#bosh" aria-label="7 Sport Kokand"><img src="logo.png" alt="7 Sport Kokand logotipi" width="92" height="92"></a>
-      <div class="word">7 Sport<small>KOKAND</small></div>
+
+<!-- Ikonkalar to'plami -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h14l-1.1 11.5H6.1z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 12h14"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></g></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></g></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 5.5L16 12l-6.5 6.5"/></g></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5v15M6.5 14l5.5 5.5 5.5-5.5"/></g></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h2.5c4.5 0 6.5 10 11 10H20"/><path d="M17.5 14l3 3-3 3"/><path d="M4 17h2.5c1.6 0 2.9-1.3 4-3"/><path d="M13.5 10c1.1-1.7 2.4-3 4-3H20"/><path d="M17.5 4l3 3-3 3"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 8.5h16M4 15.5h16"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M6.8 3.5h2.9l1.5 4-2 1.4a11.5 11.5 0 0 0 5.9 5.9l1.4-2 4 1.5v2.9a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.8 5.6a2 2 0 0 1 2-2.1z"/></g></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 4L3.5 11l6 2.5L12 20l8.5-16z"/><path d="M9.5 13.5L20.5 4"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M15 9V5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15H9"/></g></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15M10 7V4.5h4V7M6.5 7l1 13h9l1-13"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15.2 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></g></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.5v-15M6.5 10L12 4.5l5.5 5.5"/></g></symbol>
+    <!-- parvarish belgilari -->
+    <symbol id="c-wash" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 10l2.6 15h18.8L28 10"/><path d="M4 10c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0"/></g><text x="16" y="22" text-anchor="middle" font-size="8.5" font-weight="700" fill="currentColor">30</text></symbol>
+    <symbol id="c-nobleach" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16 5l12 21H4z"/><path d="M7 9l18 19M25 9L7 28" stroke-linecap="round"/></g></symbol>
+    <symbol id="c-dry" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="5" width="22" height="22"/><circle cx="16" cy="16" r="8"/></g><circle cx="16" cy="16" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="c-iron" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 24h24l-2.4-9.5A3.5 3.5 0 0 0 22.2 12H10"/><path d="M10 12V9h9"/></g><circle cx="17" cy="19" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="c-noclean" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="16" cy="16" r="10"/><path d="M7 7l18 18M25 7L7 25"/></g></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#kolleksiya">Kolleksiyaga o‘tish</a>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="7 SPORT Kokand — sahifa boshiga"><img src="img/logo.png" alt="" width="46" height="46"></a>
+  <nav class="nav__links" aria-label="Asosiy menyu">
+    <a href="#kolleksiya">Kolleksiya</a>
+    <a href="#obraz">Obraz yig‘ish</a>
+    <a href="#olcham">O‘lchamlar</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+  <button class="cart-btn" type="button" aria-controls="cart" aria-expanded="false">
+    <svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg>
+    <span>Savat</span>
+    <span class="cart-btn__count" data-cart-count>0</span>
+    <span class="sr">ta buyum</span>
+  </button>
+  <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menyuni ochish">
+    <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Mobil menyu">
+  <a href="#kolleksiya">Kolleksiya</a>
+  <a href="#obraz">Obraz yig‘ish</a>
+  <a href="#olcham">O‘lchamlar</a>
+  <a href="#aloqa">Aloqa</a>
+</nav>
+
+<main id="top">
+
+  <!-- ============ KOLLEKSIYA: ilgichdagi yorliqlar ============ -->
+  <section class="rack" id="kolleksiya" aria-labelledby="hero-title">
+    <div class="rack__intro">
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-title__big">Sportga</span>
+        <span class="hero-title__big">tayyor.</span>
+        <span class="hero-title__small">Kiyim va krossovkalar — bir joyda.</span>
+      </h1>
+      <p class="hero-lede">Qo‘qondagi 7 SPORT do‘koni: xudi, shim, kurtka va krossovkalar. Pastga aylantiring — har bir mahsulot yorlig‘ida narxi va o‘lchami bor.</p>
+      <div class="hero-actions">
+        <a class="btn btn--light" href="#obraz">Obraz yig‘ish <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+      </div>
     </div>
-    <nav aria-label="Asosiy menyu">
-      <ul>
-        <li><a href="#bosh" data-nav="bosh">Bosh sahifa</a></li>
-        <li><a href="#katalog" data-nav="katalog">Katalog</a></li>
-        <li><a href="#dokon" data-nav="dokon">Do'kon</a></li>
-        <li><a href="#boglanish" data-nav="boglanish">Bog'lanish</a></li>
+
+    <span class="rack__marker" aria-hidden="true"></span>
+
+    <div class="rack__sticky">
+      <div class="rack__rail" aria-hidden="true"></div>
+
+      <ul class="rack__track" aria-label="8 ta mahsulot">
+
+        <li class="hang" style="--i:0;--string:46px;--base:-.6deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="nike-hudi" data-cat="top" data-name="Nike xudi" data-price="389000" data-color="navy" data-sizes="S M L XL XXL" data-size="M" aria-labelledby="name-nike-hudi">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 01</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/nike-hudi.jpg" alt="To‘q ko‘k Nike xudi" width="646" height="860" decoding="async" style="--zoom:1.0;--fx:50%;--fy:45%">
+              </div>
+              <h3 class="tag__name" id="name-nike-hudi">Nike xudi</h3>
+              <p class="tag__desc">Yarim molniyali, issiq mato</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>To‘q ko‘k · S–XXL</p>
+              <div class="tag__stub">
+                <span class="tag__price">389 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Nike xudi — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:1;--string:66px;--base:.5deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="adidas-sviter" data-cat="top" data-name="Adidas sviter" data-price="329000" data-color="white" data-sizes="S M L XL XXL" data-size="M" aria-labelledby="name-adidas-sviter">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 02</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/nike-hudi-2.jpg" alt="Oq Adidas sviter" width="1290" height="1720" decoding="async" style="--zoom:1.12;--fx:50%;--fy:62%">
+              </div>
+              <h3 class="tag__name" id="name-adidas-sviter">Adidas sviter</h3>
+              <p class="tag__desc">Dumaloq yoqa, katta logotip</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>Oq · S–XXL</p>
+              <div class="tag__stub">
+                <span class="tag__price">329 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Adidas sviter — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:2;--string:38px;--base:-.3deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="columbia-kurtka" data-cat="top" data-name="Columbia kurtka" data-price="690000" data-color="navy" data-sizes="S M L XL XXL" data-size="M" aria-labelledby="name-columbia-kurtka">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 03</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/colombia-kurtka.jpg" alt="To‘q ko‘k Columbia kurtka" width="1290" height="1720" decoding="async" style="--zoom:1.0;--fx:50%;--fy:50%">
+              </div>
+              <h3 class="tag__name" id="name-columbia-kurtka">Columbia kurtka</h3>
+              <p class="tag__desc">Kapyushonli, to‘liq molniyali</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>To‘q ko‘k · S–XXL</p>
+              <div class="tag__stub">
+                <span class="tag__price">690 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Columbia kurtka — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:3;--string:58px;--base:.7deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="adidas-shim" data-cat="bottom" data-name="Adidas shim" data-price="349000" data-color="navy" data-sizes="S M L XL XXL" data-size="M" aria-labelledby="name-adidas-shim">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 04</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/adidas-brija.jpg" alt="To‘q ko‘k Adidas shim" width="1290" height="1720" decoding="async" style="--zoom:1.0;--fx:55%;--fy:50%">
+              </div>
+              <h3 class="tag__name" id="name-adidas-shim">Adidas shim</h3>
+              <p class="tag__desc">Molniyali cho‘ntaklar</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>To‘q ko‘k · S–XXL</p>
+              <div class="tag__stub">
+                <span class="tag__price">349 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Adidas shim — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:4;--string:42px;--base:-.5deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="nike-shim" data-cat="bottom" data-name="Nike shim" data-price="329000" data-color="navy" data-sizes="S M L XL XXL" data-size="M" aria-labelledby="name-nike-shim">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 05</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/nike-brija.jpg" alt="To‘q ko‘k Nike shim" width="646" height="860" decoding="async" style="--zoom:1.04;--fx:55%;--fy:45%">
+              </div>
+              <h3 class="tag__name" id="name-nike-shim">Nike shim</h3>
+              <p class="tag__desc">Poychasi rezinkali, yumshoq</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>To‘q ko‘k · S–XXL</p>
+              <div class="tag__stub">
+                <span class="tag__price">329 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Nike shim — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:5;--string:64px;--base:.4deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="adidas-krossovka" data-cat="shoes" data-name="Adidas krossovka" data-price="549000" data-color="blue" data-sizes="36 37 38 39 40 41 42 43 44 45" data-size="42" aria-labelledby="name-adidas-krossovka">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 06</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/adidas-krosovka.jpg" alt="Ko‘k Adidas krossovka" width="1290" height="1720" decoding="async" style="--zoom:1.22;--fx:55%;--fy:58%">
+              </div>
+              <h3 class="tag__name" id="name-adidas-krossovka">Adidas krossovka</h3>
+              <p class="tag__desc">Yengil, to‘rli mato</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>Ko‘k · 36–45</p>
+              <div class="tag__stub">
+                <span class="tag__price">549 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Adidas krossovka — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:6;--string:50px;--base:-.4deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="kuk-krossovka" data-cat="shoes" data-name="Ko‘k krossovka" data-price="499000" data-color="navy" data-sizes="36 37 38 39 40 41 42 43 44 45" data-size="42" aria-labelledby="name-kuk-krossovka">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 07</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/kuk-krosovka.jpg" alt="To‘q ko‘k krossovka" width="646" height="860" decoding="async" style="--zoom:1.0;--fx:50%;--fy:50%">
+              </div>
+              <h3 class="tag__name" id="name-kuk-krossovka">Ko‘k krossovka</h3>
+              <p class="tag__desc">Har kunlik, oq taglik</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>To‘q ko‘k · 36–45</p>
+              <div class="tag__stub">
+                <span class="tag__price">499 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Ko‘k krossovka — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="hang" style="--i:7;--string:56px;--base:.3deg">
+          <div class="hang__body">
+            <span class="hang__loop" aria-hidden="true"></span>
+            <svg class="hang__string" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2.6 0 4.5 100M7.4 0 5.5 100"/></svg>
+            <article class="tag" data-id="columbia-krossovka" data-cat="shoes" data-name="Columbia krossovka" data-price="629000" data-color="black" data-sizes="36 37 38 39 40 41 42 43 44 45" data-size="42" aria-labelledby="name-columbia-krossovka">
+              <div class="tag__top"><span>7 SPORT</span><span>№ 08</span></div>
+              <div class="tag__window">
+                <img class="photo" src="img/colombia.jpg" alt="Qora Columbia krossovka" width="1290" height="1720" decoding="async" style="--zoom:1.15;--fx:55%;--fy:50%">
+              </div>
+              <h3 class="tag__name" id="name-columbia-krossovka">Columbia krossovka</h3>
+              <p class="tag__desc">Qalin, mustahkam taglik</p>
+              <p class="tag__meta"><span class="tag__dot" aria-hidden="true"></span>Qora · 36–45</p>
+              <div class="tag__stub">
+                <span class="tag__price">629 000 so‘m</span>
+                <button type="button" class="tag__add" data-add aria-label="Columbia krossovka — savatga qo‘shish">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Savatga</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </li>
+
+        <li class="rack__end">
+          <p class="rack__end-title">Hozircha shu — 8 ta mahsulot.</p>
+          <p class="rack__end-text">Istalgan ustki kiyimni istalgan shim va krossovka bilan kiying — hammasi bir-biriga mos.</p>
+          <a class="btn btn--light" href="#obraz">Obraz yig‘ish <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        </li>
       </ul>
-    </nav>
-    <div class="quick" id="quick"></div>
-  </aside>
 
-  <div style="min-width:0">
-    <div class="top">
-      <a class="brand" href="#bosh" aria-label="7 Sport Kokand">
-        <span class="logo"><img src="logo.png" alt="" width="40" height="40"></span><b>7 Sport</b>
-      </a>
-      <a class="tg" id="topTg" href="#boglanish" target="_blank" rel="noopener">Telegram</a>
+      <div class="rack__hud" aria-hidden="true">
+        <div class="hud__hint" data-hud-hint><svg class="icon"><use href="#i-down"/></svg><span>Pastga aylantiring</span></div>
+        <div class="hud__count"><span>№ <b data-hud-count>01</b> / <span data-hud-total>08</span></span><span class="hud__bar"><i data-hud-bar></i></span></div>
+      </div>
     </div>
 
-    <main>
-      <section id="bosh">
-        <div class="hero">
-          <div class="mono">Sport kiyim do'koni · Qo'qon</div>
-          <h1>Sport kiyim va poyabzal</h1>
-          <p>Qo'qondagi 7 Sport do'konida mashg'ulot va kundalik kiyim uchun futbolka, kostyum, kurtka, shim, krossovka va aksessuarlar.</p>
-          <div class="btns">
-            <a class="btn solid" href="#katalog">Katalogni ko'rish</a>
-            <a class="btn ghost" href="#boglanish">Bog'lanish</a>
+    <div class="rack__runway" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ OBRAZ YIG'ISH ============ -->
+  <section class="builder on-light" id="obraz" aria-labelledby="builder-title">
+    <div class="tape" aria-hidden="true">
+      <div class="tape__track">
+        <div class="tape__set">
+          <span>Xudi</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+          <span>Shim</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+          <span>Kurtka</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+          <span>Krossovka</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+          <span>7 SPORT</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+          <span>Qo‘qon</span><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <header class="section-head">
+      <h2 class="h2" id="builder-title">Obraz yig‘ing. Baribir mos tushadi.</h2>
+      <p>To‘q ko‘k, qora va oq bir-biri bilan doim uyg‘un. Ustki kiyim, shim va krossovkani tanlang — 8 ta mahsulotdan jami <strong data-combos>18</strong> xil obraz chiqadi.</p>
+    </header>
+
+    <div class="builder__grid">
+      <div class="board" data-reveal>
+        <p class="board__label">Obraz № <span data-outfit-no>01</span> / <span data-combos>18</span></p>
+        <figure class="frame frame--top" data-slot-view="top"><figcaption class="frame__cap" data-cap>Nike xudi · To‘q ko‘k</figcaption></figure>
+        <figure class="frame frame--bottom" data-slot-view="bottom"><figcaption class="frame__cap" data-cap>Nike shim · To‘q ko‘k</figcaption></figure>
+        <figure class="frame frame--shoes" data-slot-view="shoes"><figcaption class="frame__cap" data-cap>Columbia krossovka · Qora</figcaption></figure>
+      </div>
+
+      <div class="controls">
+        <div class="ctrl" data-slot="top" data-color="navy">
+          <span class="ctrl__label" id="lbl-top">Ustki kiyim</span>
+          <div class="picker" role="group" aria-labelledby="lbl-top">
+            <button class="picker__btn" type="button" data-step="-1" aria-label="Oldingi: ustki kiyim"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <output class="picker__name" data-name>Nike xudi</output>
+            <button class="picker__btn" type="button" data-step="1" aria-label="Keyingi: ustki kiyim"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+          <span class="ctrl__color" data-color-label>To‘q ko‘k</span>
+        </div>
+
+        <div class="ctrl" data-slot="bottom" data-color="navy">
+          <span class="ctrl__label" id="lbl-bottom">Shim</span>
+          <div class="picker" role="group" aria-labelledby="lbl-bottom">
+            <button class="picker__btn" type="button" data-step="-1" aria-label="Oldingi: shim"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <output class="picker__name" data-name>Nike shim</output>
+            <button class="picker__btn" type="button" data-step="1" aria-label="Keyingi: shim"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+          <span class="ctrl__color" data-color-label>To‘q ko‘k</span>
+        </div>
+
+        <div class="ctrl" data-slot="shoes" data-color="black">
+          <span class="ctrl__label" id="lbl-shoes">Krossovka</span>
+          <div class="picker" role="group" aria-labelledby="lbl-shoes">
+            <button class="picker__btn" type="button" data-step="-1" aria-label="Oldingi: krossovka"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <output class="picker__name" data-name>Columbia krossovka</output>
+            <button class="picker__btn" type="button" data-step="1" aria-label="Keyingi: krossovka"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+          <span class="ctrl__color" data-color-label>Qora</span>
+        </div>
+
+        <div class="summary">
+          <div class="summary__total">
+            <span class="ctrl__label">Obraz narxi</span>
+            <output class="summary__price" data-outfit-price>1 347 000 so‘m</output>
+          </div>
+          <div class="summary__actions">
+            <button class="btn btn--ghost" type="button" data-shuffle><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>Tasodifiy</button>
+            <button class="btn btn--dark" type="button" data-add-outfit><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Obrazni savatga</button>
           </div>
         </div>
-        <ul class="cats" id="cats"></ul>
-      </section>
+      </div>
+    </div>
+  </section>
 
-      <section id="katalog">
-        <div class="sh">
-          <h2>Katalog</h2>
-          <p>Narx va mavjud o'lchamni Telegram orqali aniqlang.</p>
-        </div>
-        <div class="filters" id="filters" role="group" aria-label="Toifa bo'yicha filtr"></div>
-        <div class="grid" id="grid"></div>
-        <p class="note">Narxlar so'mda. Rang va o'lcham mavjudligini do'konda yoki Telegramda tekshiring.</p>
-      </section>
+  <!-- ============ O'LCHAM VA PARVARISH ============ -->
+  <section class="care on-light" id="olcham" aria-labelledby="care-title">
+    <div class="care__inner">
+      <div class="care__copy">
+        <h2 class="h2" id="care-title">O‘lchamingizni toping.</h2>
+        <p>Jadval taxminiy. Ikki o‘lcham orasida bo‘lsangiz, erkinroq turishi uchun kattasini tanlang.</p>
+        <p>Kiyimlar S dan XXL gacha, poyabzal 36 dan 45 gacha. Do‘konda kelib kiyib ko‘rishingiz mumkin.</p>
+        <p>Kiyim uzoq xizmat qilishi uchun yorliqdagi parvarish belgilariga amal qiling.</p>
+      </div>
 
-      <section id="dokon">
-        <div class="sh">
-          <h2>Do'kon</h2>
-          <p>Qo'qon shahridamiz. Kelib kiyib ko'ring yoki Telegramda yozing.</p>
-        </div>
-        <div class="store">
-          <div class="front">
-            <svg viewBox="0 0 640 400" role="img" aria-label="7 Sport Kokand do'koni peshtoqi">
-              <rect width="640" height="400" fill="#1B1C1E"/>
-              <text x="320" y="310" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="700" font-size="420" fill="none" stroke="#2C2D30" stroke-width="2">7</text>
-              <rect x="60" y="96" width="520" height="264" fill="#D4D6D8"/>
-              <rect x="40" y="40" width="560" height="64" rx="4" fill="#0B0B0C"/>
-              <text x="320" y="86" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="700" font-size="50" fill="#ECEAE5" letter-spacing="4">7 SPORT</text>
-              <text x="560" y="94" text-anchor="end" font-family="DM Mono,monospace" font-size="11" fill="#8E8C87" letter-spacing="4">KOKAND</text>
-              <g id="awn"></g>
-              <rect x="86" y="196" width="310" height="150" fill="#E8E5DF" stroke="#16181D" stroke-width="4"/>
-              <path d="M241 196 V346" stroke="#16181D" stroke-width="3"/>
-              <g id="win"></g>
-              <rect x="424" y="196" width="130" height="164" fill="#16181D"/>
-              <rect x="436" y="208" width="106" height="110" fill="#8E9299"/>
-              <path d="M489 208 V318" stroke="#16181D" stroke-width="3"/>
-              <rect x="452" y="326" width="74" height="22" rx="3" fill="#ECEAE5"/>
-              <text x="489" y="342" text-anchor="middle" font-family="DM Mono,monospace" font-weight="500" font-size="11" fill="#0B0B0C" letter-spacing="2">OCHIQ</text>
-              <circle cx="478" cy="270" r="3" fill="#16181D"/><circle cx="500" cy="270" r="3" fill="#16181D"/>
-              <rect y="360" width="640" height="40" fill="#0B0B0C"/>
-            </svg>
-          </div>
-          <div class="about">
-            <p>Yugurish, zal, futbol yoki ko'chada yurish uchun kiyim va poyabzal. Kelib kiyib ko'rasiz, mos o'lchamni joyida tanlaysiz. Kerak bo'lsa, Telegramda rasm va narxni yuboramiz.</p>
-            <dl class="dl">
-              <div><dt class="mono">Manzil</dt><dd id="addr">—</dd></div>
-              <div><dt class="mono">Ish vaqti</dt><dd id="hours">—</dd></div>
-              <div><dt class="mono">O'lchamlar</dt><dd>S–XXL, poyabzal 36–45</dd></div>
-            </dl>
-            <a class="btn solid" id="mapBtn" href="#dokon" target="_blank" rel="noopener">Xaritada ochish <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="map">
-          <svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Do'kon joylashuvi sxemasi">
-            <rect width="1000" height="300" fill="#1B1C1E"/>
-            <g fill="#26272A">
-              <rect x="20" y="20" width="200" height="70" rx="6"/><rect x="240" y="20" width="160" height="70" rx="6"/><rect x="600" y="20" width="180" height="70" rx="6"/><rect x="800" y="20" width="180" height="70" rx="6"/>
-              <rect x="20" y="112" width="200" height="80" rx="6"/><rect x="240" y="112" width="160" height="80" rx="6"/><rect x="600" y="112" width="180" height="80" rx="6"/><rect x="800" y="112" width="180" height="80" rx="6"/>
-              <rect x="20" y="214" width="200" height="66" rx="6"/><rect x="240" y="214" width="160" height="66" rx="6"/><rect x="420" y="214" width="160" height="66" rx="6"/><rect x="600" y="214" width="180" height="66" rx="6"/><rect x="800" y="214" width="180" height="66" rx="6"/>
-              <rect x="420" y="20" width="160" height="70" rx="6"/>
-            </g>
-            <rect x="420" y="112" width="160" height="80" rx="6" fill="#D4D6D8"/>
-            <g stroke="#3A3B3E" stroke-width="6"><path d="M0 101 H1000"/><path d="M0 203 H1000"/><path d="M410 0 V300"/><path d="M590 0 V300"/></g>
-            <g transform="translate(500 120)">
-              <ellipse cx="0" cy="50" rx="16" ry="4" fill="rgba(0,0,0,.35)"/>
-              <path d="M0 50 C-20 22 -26 10 -26 0 A26 26 0 1 1 26 0 C26 10 20 22 0 50Z" fill="#0B0B0C"/>
-              <circle r="18" fill="#ECEAE5"/>
-              <text y="9" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="700" font-size="26" fill="#0B0B0C">7</text>
-            </g>
-          </svg>
-          <span class="mono cap2">Sxematik xarita · Qo'qon</span>
-        </div>
-      </section>
+      <div class="care-label" data-reveal>
+        <div class="care-label__head"><span class="care-label__brand">7SPORT</span><span>O‘lcham jadvali, sm</span></div>
+        <table class="sizes">
+          <caption class="sr">O‘lchamlar jadvali, santimetrda</caption>
+          <thead>
+            <tr><th scope="col">O‘lcham</th><th scope="col">Ko‘krak</th><th scope="col">Bel</th><th scope="col">Bo‘y</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">S</th><td>88–96</td><td>72–80</td><td>164–172</td></tr>
+            <tr><th scope="row">M</th><td>96–104</td><td>80–88</td><td>170–178</td></tr>
+            <tr><th scope="row">L</th><td>104–112</td><td>88–96</td><td>176–184</td></tr>
+            <tr><th scope="row">XL</th><td>112–120</td><td>96–104</td><td>182–190</td></tr>
+            <tr><th scope="row">XXL</th><td>120–128</td><td>104–112</td><td>188–196</td></tr>
+          </tbody>
+        </table>
+        <ul class="care-icons">
+          <li><svg aria-hidden="true"><use href="#c-wash"/></svg><span>30°C da yuvish</span></li>
+          <li><svg aria-hidden="true"><use href="#c-nobleach"/></svg><span>Oqartirmang</span></li>
+          <li><svg aria-hidden="true"><use href="#c-dry"/></svg><span>Past haroratda quritish</span></li>
+          <li><svg aria-hidden="true"><use href="#c-iron"/></svg><span>Past haroratda dazmollash</span></li>
+          <li><svg aria-hidden="true"><use href="#c-noclean"/></svg><span>Kimyoviy tozalamang</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-      <section id="boglanish" style="margin-top:clamp(56px,8vw,96px)">
-        <div class="sh">
-          <h2>Bog'lanish</h2>
-          <p>Model, o'lcham va narx haqida yozing yoki qo'ng'iroq qiling.</p>
+  <!-- ============ BUYURTMA VA ALOQA ============ -->
+  <section class="order" id="aloqa" aria-labelledby="order-title">
+    <div class="order__inner">
+      <div class="order__steps">
+        <h2 class="h2" id="order-title">Buyurtma uch qadamda.</h2>
+        <ol class="steps">
+          <li><span class="steps__n" aria-hidden="true">1</span><div><h3>Tanlang</h3><p>Yorliqdagi modelni tanlang yoki obraz yig‘ing.</p></div></li>
+          <li><span class="steps__n" aria-hidden="true">2</span><div><h3>Savatga qo‘shing</h3><p>Savatda o‘lcham va sonini tekshiring.</p></div></li>
+          <li><span class="steps__n" aria-hidden="true">3</span><div><h3>Bizga yozing</h3><p>Buyurtma ro‘yxatini nusxalab, Telegram yoki telefon orqali yuboring — qolganini birga hal qilamiz.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="contact">
+        <h3 class="contact__title">Aloqa</h3>
+        <p class="contact__lead">Qo‘qondagi do‘konimizga kelib kiyib ko‘ring yoki Telegramda yozing.</p>
+        <a class="contact__row" href="https://t.me/sport7_kokand" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span><small>Telegram</small>@sport7_kokand</span></a>
+        <a class="contact__row" href="https://instagram.com/7sport_kokand" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><span><small>Instagram</small>@7sport_kokand</span></a>
+        <a class="contact__row" href="tel:+998901234567"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><small>Telefon</small>+998 90 123 45 67</span></a>
+        <a class="contact__row" href="https://www.google.com/maps/search/?api=1&amp;query=7+Sport+Qo%27qon" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span><small>Manzil · har kuni 09:00 – 20:00</small>Qo‘qon shahri, Farg‘ona viloyati</span></a>
+        <div class="contact__cart" data-contact-cart hidden>
+          <p>Savatingizda <strong data-contact-count>0</strong> ta buyum · <strong data-contact-total>0 so‘m</strong></p>
+          <button class="btn btn--dark" type="button" data-copy-order><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Ro‘yxatni nusxalash</button>
         </div>
-        <ul class="lines" id="lines"></ul>
-        <div class="fine mono"><span>© 2026 7 Sport Kokand</span><span>Qo'qon, O'zbekiston</span></div>
-      </section>
-    </main>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__label" aria-hidden="true"><span>7 SPORT</span></div>
+  <div class="footer__meta">
+    <p>© 2026 7 SPORT · Qo‘qon, O‘zbekiston</p>
+    <nav class="footer__links" aria-label="Pastki menyu">
+      <a href="#kolleksiya">Kolleksiya</a>
+      <a href="#obraz">Obraz yig‘ish</a>
+      <a href="#olcham">O‘lchamlar</a>
+      <a href="#aloqa">Aloqa</a>
+      <a href="#top" class="footer__up">Yuqoriga <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ============ SAVAT ============ -->
+<div class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+  <div class="cart__scrim" data-cart-close></div>
+  <div class="cart__panel">
+    <header class="cart__head">
+      <h2 id="cart-title">Savat</h2>
+      <button class="cart__close" type="button" data-cart-close aria-label="Savatni yopish"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+    <ul class="cart__list" data-cart-list></ul>
+    <p class="cart__empty" data-cart-empty>Savat hozircha bo‘sh. Yorliqdagi <b>Savatga</b> tugmasini bosing yoki obraz yig‘ing.</p>
+    <footer class="cart__foot" data-cart-foot>
+      <div class="cart__total"><span>Jami</span><output data-cart-total>0 so‘m</output></div>
+      <div class="cart__actions">
+        <button class="btn btn--ghost" type="button" data-copy-order><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Nusxalash</button>
+        <a class="btn btn--dark" href="#aloqa" data-checkout>Buyurtma berish</a>
+      </div>
+    </footer>
   </div>
 </div>
 
-<nav class="tabs" aria-label="Pastki menyu">
-  <a href="#bosh" data-nav="bosh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Bosh</a>
-  <a href="#katalog" data-nav="katalog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Katalog</a>
-  <a href="#dokon" data-nav="dokon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>Do'kon</a>
-  <a href="#boglanish" data-nav="boglanish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 011 1v9a1 1 0 01-1 1h-7l-5 4v-4H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>Aloqa</a>
-</nav>
+<div class="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js"></script>
 </body>
 </html>

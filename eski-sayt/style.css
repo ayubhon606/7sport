@@ -91,9 +91,6 @@ main{min-width:0;padding-left:clamp(24px,4vw,56px);padding-right:max(24px,var(--
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
 .card{display:flex;flex-direction:column;gap:14px;min-width:0}
 .tile{position:relative;aspect-ratio:1/1;border-radius:10px;background:var(--cb);display:grid;place-items:center;overflow:hidden;transition:filter .25s}
-.tile svg{width:76%;height:76%;filter:drop-shadow(0 10px 10px rgba(0,0,0,.18));transition:transform .35s}
-.tile img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card:hover .tile svg{transform:scale(1.04)}
 .card:hover .tile{filter:brightness(.96)}
 .flag{position:absolute;left:12px;top:12px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#16181D;border:1px solid rgba(0,0,0,.4);padding:3px 8px;border-radius:999px}
 .info{display:grid;gap:3px}
@@ -117,20 +114,16 @@ main{min-width:0;padding-left:clamp(24px,4vw,56px);padding-right:max(24px,var(--
 #dokon{padding-bottom:clamp(56px,8vw,96px)}
 .store{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
 .front{border-radius:10px;overflow:hidden;background:#1B1C1E}
-.front svg{display:block;width:100%;height:auto}
 .about p{margin:0 0 26px;color:var(--muted);max-width:46ch}
 .dl{margin:0 0 28px;display:grid}
 .dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
 .dl div:last-child{border-bottom:1px solid var(--line)}
 .dl dt{margin:0}
 .dl dd{margin:0;font-weight:600}
-.map{margin-top:clamp(24px,4vw,40px);position:relative;border-radius:10px;overflow:hidden;background:#1B1C1E;height:clamp(200px,28vw,300px)}
-.map svg{display:block;width:100%;height:100%}
-.map .cap2{position:absolute;left:14px;bottom:10px}
 @media (max-width:860px){.store{grid-template-columns:minmax(0,1fr)}}
 
 /* ---- Bog'lanish ---- */
-.lines{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.lines{list-style:none;margin:0;padding:0}
 .line{display:grid;grid-template-columns:150px minmax(0,1fr) auto;align-items:center;gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
 .line .val{font-family:var(--f-display);font-weight:600;font-size:clamp(1.7rem,3.8vw,2.8rem);line-height:1.05;letter-spacing:.02em;text-decoration:none;overflow-wrap:anywhere;display:block;transition:padding .2s}
 a.val:hover{padding-left:10px}
@@ -139,3 +132,17 @@ a.val:hover{padding-left:10px}
 @media (max-width:720px){.line{grid-template-columns:minmax(0,1fr) auto}.line .mono{grid-column:1/-1}}
 .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:64px;padding-top:18px;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---- Rasmlar ---- */
+.photo{display:block;width:100%;height:100%;object-fit:cover} /* cover = to'ldirib kesadi, contain = butun rasm ko'rinadi */
+.tile{--cb:var(--c1)}
+.tile .photo{position:absolute;inset:0}
+.card:hover .photo{transform:scale(1.03)}
+.photo{transition:transform .35s}
+.ph{position:absolute;inset:0;display:grid;place-content:center;gap:6px;text-align:center;padding:12px;color:#5b5d60;border:1px dashed #9a9ea3;border-radius:inherit;margin:10px}
+.ph span{font-weight:600;font-size:14px}
+.ph code{font-family:var(--f-mono);font-size:11px;overflow-wrap:anywhere}
+.front{position:relative;aspect-ratio:4/3;display:grid}
+.front .photo{position:absolute;inset:0}
+.front .ph{color:#8E8C87;border-color:#3A3B3E}
+[hidden]{display:none!important}
